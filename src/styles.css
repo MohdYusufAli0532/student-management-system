@@ -1,0 +1,110 @@
+/* You can add global styles to this file, and also import other style files */
+/* Global style */
+body {
+  background: linear-gradient(135deg, #f7f2ff, #e8f1ff);
+  font-family: 'Poppins', sans-serif;
+  color: #4a4a4a;
+}
+
+.card-glass {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(15px);
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.card-glass:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Top title */
+.title-main {
+  font-size: 32px;
+  font-weight: 600;
+  color: #5a4ca3;
+}
+
+.subtitle-main {
+  color: #9f9f9f;
+  font-size: 14px;
+}
+
+/* Tabs */
+.nav-tabs .nav-link {
+  background: transparent;
+  border: none;
+  color: #6d6d6d;
+  font-weight: 500;
+  padding: 10px 25px;
+}
+
+.nav-tabs .nav-link.active {
+  background: #6c63ff;
+  color: white;
+  border-radius: 25px;
+  box-shadow: 0 4px 12px rgba(108, 99, 255, 0.3);
+}
+
+/* Dashboard cards */
+.dashboard-card {
+  padding: 25px;
+  text-align: center;
+  border-radius: 18px;
+  height: 110px;
+  font-weight: 500;
+  color: #4a4a4a;
+  font-size: 18px;
+}
+
+.dashboard-number {
+  font-size: 32px;
+  font-weight: 600;
+  color: #4a4a4a;
+}
+
+/* Card gradients */
+.bg-card-purple {
+  background: linear-gradient(135deg, #f2e9ff, #e4d7ff);
+}
+
+.bg-card-green {
+  background: linear-gradient(135deg, #e0fff3, #cbffe7);
+}
+
+.bg-card-pink {
+  background: linear-gradient(135deg, #ffe8f6, #ffd9ef);
+}
+
+/* Table */
+.custom-table thead {
+  background: linear-gradient(135deg, #8d83ff, #746dff);
+  color: white;
+}
+
+.custom-table {
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+}
+
+/* Status badges */
+.status-active {
+  background: #46c98b;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+}
+
+.status-inactive {
+  background: #b8b8d1;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+}

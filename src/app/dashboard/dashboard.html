@@ -1,0 +1,75 @@
+<nav class="navbar">
+  <div class="nav-left">Student Management System</div>
+
+  <ul class="nav-links">
+    <li><a routerLink="/dashboard" routerLinkActive="active">Dashboard</a></li>
+    <li><a routerLink="/students" routerLinkActive="active">Students</a></li>
+    <li><a routerLink="/add-student" routerLinkActive="active">Add Student</a></li>
+    <li><a routerLink="/settings" routerLinkActive="active">Settings</a></li>
+  </ul>
+</nav>
+
+<div class="container mt-4">
+  <div class="text-center mb-4">
+    <h2 class="title-main">Student Management System</h2>
+    <p class="subtitle-main">Manage students with ease & elegance</p>
+  </div>
+
+  <!-- Tabs -->
+
+  <!-- Cards -->
+  <div class="row g-4 mb-4">
+    <div class="col-md-4">
+      <div class="dashboard-card bg-card-purple card-glass">
+        Total Students
+        <div class="dashboard-number">{{ totalStudents }}</div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="dashboard-card bg-card-green card-glass">
+        Active Students
+        <div class="dashboard-number">{{ activeStudents }}</div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="dashboard-card bg-card-pink card-glass">
+        New Admissions
+        <div class="dashboard-number">{{ newAdmissions }}</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Table -->
+  <div class="card-glass mt-4">
+    <h5 class="mb-3">Student List</h5>
+
+    <table class="table custom-table">
+      <thead>
+        <tr>
+          <th>Roll No.</th>
+          <th>Name</th>
+          <th>Class</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let student of students">
+          <td>{{ student.id }}</td>
+          <td>{{ student.name }}</td>
+          <td>{{ student.class }}</td>
+          <td>
+            <span [class.status-active]="student.status === 'Active'" 
+                  [class.status-inactive]="student.status === 'Inactive'">
+              {{ student.status }}
+            </span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="text-center mt-3">© 2026 Student Management System</div>
+</div>
